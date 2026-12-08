@@ -18,11 +18,11 @@
 }
 </style>
 <g class="metric" style="animation-delay: 0ms">
-<text x="40" y="118" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="44" fill="#F3F0FF" font-weight="800">65,758</text>
+<text x="40" y="118" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="44" fill="#F3F0FF" font-weight="800">44,337</text>
 <text x="40" y="148" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="17" fill="#ABA1CC">Contributions (12 mo)</text>
 </g>
 <g class="metric" style="animation-delay: 120ms">
-<text x="270" y="118" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="44" fill="#F3F0FF" font-weight="800">85</text>
+<text x="270" y="118" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="44" fill="#F3F0FF" font-weight="800">84</text>
 <text x="270" y="148" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="17" fill="#ABA1CC">Public repositories</text>
 </g>
 <g class="metric" style="animation-delay: 240ms">
@@ -38,31 +38,31 @@
 <text x="40" y="208" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="14" fill="#8FA0FF" font-weight="800" letter-spacing="1.5">TOP LANGUAGES · BY CODE SIZE</text>
 <defs><clipPath id="languages"><rect x="40" y="222" width="920" height="12" rx="6"/></clipPath></defs>
 <g clip-path="url(#languages)">
-<rect class="language-segment" style="animation-delay: 0ms" x="40.000000" y="222" width="502.420177" height="12" fill="#f1e05a"/>
-<rect class="language-segment" style="animation-delay: 120ms" x="542.420177" y="222" width="354.910800" height="12" fill="#4F5D95"/>
-<rect class="language-segment" style="animation-delay: 240ms" x="897.330977" y="222" width="34.301236" height="12" fill="#3572A5"/>
-<rect class="language-segment" style="animation-delay: 360ms" x="931.632212" y="222" width="14.979892" height="12" fill="#f7523f"/>
-<rect class="language-segment" style="animation-delay: 480ms" x="946.612104" y="222" width="9.969308" height="12" fill="#3178c6"/>
-<rect class="language-segment" style="animation-delay: 600ms" x="956.581412" y="222" width="2.000000" height="12" fill="#89e051"/>
-<rect class="language-segment" style="animation-delay: 720ms" x="958.194635" y="222" width="2.000000" height="12" fill="#ABA1CC"/>
-<line x1="542.420177" y1="222" x2="542.420177" y2="234" stroke="#1E1832" stroke-width="2"/>
-<line x1="897.330977" y1="222" x2="897.330977" y2="234" stroke="#1E1832" stroke-width="2"/>
-<line x1="931.632212" y1="222" x2="931.632212" y2="234" stroke="#1E1832" stroke-width="2"/>
-<line x1="946.612104" y1="222" x2="946.612104" y2="234" stroke="#1E1832" stroke-width="2"/>
-<line x1="956.581412" y1="222" x2="956.581412" y2="234" stroke="#1E1832" stroke-width="2"/>
-<line x1="958.194635" y1="222" x2="958.194635" y2="234" stroke="#1E1832" stroke-width="2"/>
+<rect class="language-segment" style="animation-delay: 0ms" x="40.000000" y="222" width="499.583473" height="12" fill="#f1e05a"/>
+<rect class="language-segment" style="animation-delay: 120ms" x="539.583473" y="222" width="352.741945" height="12" fill="#4F5D95"/>
+<rect class="language-segment" style="animation-delay: 240ms" x="892.325418" y="222" width="37.045744" height="12" fill="#3572A5"/>
+<rect class="language-segment" style="animation-delay: 360ms" x="929.371162" y="222" width="16.178462" height="12" fill="#f7523f"/>
+<rect class="language-segment" style="animation-delay: 480ms" x="945.549624" y="222" width="10.766971" height="12" fill="#3178c6"/>
+<rect class="language-segment" style="animation-delay: 600ms" x="956.316595" y="222" width="2.000000" height="12" fill="#89e051"/>
+<rect class="language-segment" style="animation-delay: 720ms" x="958.058895" y="222" width="2.000000" height="12" fill="#ABA1CC"/>
+<line x1="539.583473" y1="222" x2="539.583473" y2="234" stroke="#1E1832" stroke-width="2"/>
+<line x1="892.325418" y1="222" x2="892.325418" y2="234" stroke="#1E1832" stroke-width="2"/>
+<line x1="929.371162" y1="222" x2="929.371162" y2="234" stroke="#1E1832" stroke-width="2"/>
+<line x1="945.549624" y1="222" x2="945.549624" y2="234" stroke="#1E1832" stroke-width="2"/>
+<line x1="956.316595" y1="222" x2="956.316595" y2="234" stroke="#1E1832" stroke-width="2"/>
+<line x1="958.058895" y1="222" x2="958.058895" y2="234" stroke="#1E1832" stroke-width="2"/>
 </g>
 <g class="legend" style="animation-delay: 480ms">
 <circle cx="45" cy="265" r="5" fill="#f1e05a"/>
-<text x="58" y="270" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">JavaScript <tspan fill="#ABA1CC">54.6%</tspan></text>
+<text x="58" y="270" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">JavaScript <tspan fill="#ABA1CC">54.3%</tspan></text>
 <circle cx="275" cy="265" r="5" fill="#4F5D95"/>
-<text x="288" y="270" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">PHP <tspan fill="#ABA1CC">38.6%</tspan></text>
+<text x="288" y="270" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">PHP <tspan fill="#ABA1CC">38.3%</tspan></text>
 <circle cx="505" cy="265" r="5" fill="#3572A5"/>
-<text x="518" y="270" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">Python <tspan fill="#ABA1CC">3.7%</tspan></text>
+<text x="518" y="270" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">Python <tspan fill="#ABA1CC">4.0%</tspan></text>
 <circle cx="735" cy="265" r="5" fill="#f7523f"/>
-<text x="748" y="270" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">Blade <tspan fill="#ABA1CC">1.6%</tspan></text>
+<text x="748" y="270" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">Blade <tspan fill="#ABA1CC">1.8%</tspan></text>
 <circle cx="45" cy="293" r="5" fill="#3178c6"/>
-<text x="58" y="298" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">TypeScript <tspan fill="#ABA1CC">1.1%</tspan></text>
+<text x="58" y="298" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">TypeScript <tspan fill="#ABA1CC">1.2%</tspan></text>
 <circle cx="275" cy="293" r="5" fill="#89e051"/>
 <text x="288" y="298" font-family="Outfit, &#x27;Plus Jakarta Sans&#x27;, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" fill="#F3F0FF">Shell <tspan fill="#ABA1CC">0.2%</tspan></text>
 <circle cx="505" cy="293" r="5" fill="#ABA1CC"/>
